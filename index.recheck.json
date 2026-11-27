@@ -1,0 +1,660 @@
+[
+ {
+  "name": "311漫画",
+  "key": "s311_com",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/s311_com.js",
+  "description": "直连可用｜实测 45/10"
+ },
+ {
+  "name": "4399漫画网",
+  "key": "mh4399",
+  "version": "1.0.5",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mh4399.js",
+  "description": "直连可用｜实测 42/16"
+ },
+ {
+  "name": "51漫画",
+  "key": "manga51",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manga51.js",
+  "description": "直连可用｜实测 24/4"
+ },
+ {
+  "name": "CxC",
+  "key": "cxc",
+  "version": "1.0.4",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/cxc.js",
+  "description": "直连可用｜实测 24/0"
+ },
+ {
+  "name": "GoDa漫画",
+  "key": "goda",
+  "version": "1.2.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/goda.js",
+  "description": "直连可用｜实测 ✗/18"
+ },
+ {
+  "name": "LINE WEBTOON",
+  "key": "webtoons_zh_hant",
+  "version": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/webtoons_zh_hant.js",
+  "description": "直连可用｜实测 76/0"
+ },
+ {
+  "name": "MOJOIN",
+  "key": "mojoin_v2",
+  "version": "1.0.7",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mojoin_v2.js",
+  "description": "直连可用｜实测 20/0"
+ },
+ {
+  "name": "MOJOIN",
+  "key": "mojoin",
+  "version": "1.0.8",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mojoin.js",
+  "description": "直连可用｜实测 20/0"
+ },
+ {
+  "name": "MangaDex",
+  "key": "manga_dex",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manga_dex.js",
+  "description": "直连可用｜实测 60/✗"
+ },
+ {
+  "name": "Rawkuma",
+  "key": "rawkuma",
+  "version": "1.1.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/rawkuma.js",
+  "description": "直连可用｜实测 24/0"
+ },
+ {
+  "name": "SF漫画",
+  "key": "sfacg_manhua",
+  "version": "1.0.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/sfacg_manhua.js",
+  "description": "直连可用｜实测 30/0"
+ },
+ {
+  "name": "comick",
+  "key": "comick",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/comick.js",
+  "description": "直连可用｜实测 102/3"
+ },
+ {
+  "name": "nhentai",
+  "key": "nhentai",
+  "version": "1.1.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/nhentai.js",
+  "description": "直连可用｜实测 ✗/✗"
+ },
+ {
+  "name": "vomic",
+  "key": "vomic",
+  "version": "1.2.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/vomic.js",
+  "description": "直连可用｜实测 36/10"
+ },
+ {
+  "name": "zero搬运网",
+  "key": "zerobyw33",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/zerobyw33.js",
+  "description": "直连可用｜实测 ✗/3"
+ },
+ {
+  "name": "サンデーうぇぶり",
+  "key": "sunday_webry",
+  "version": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/sunday_webry.js",
+  "description": "直连可用｜实测 38/✗"
+ },
+ {
+  "name": "再漫画",
+  "key": "zaimanhua",
+  "version": "1.0.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/zaimanhua.js",
+  "description": "直连可用｜实测 20/16"
+ },
+ {
+  "name": "动漫屋",
+  "key": "dm5",
+  "version": "7.0.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/dm5.js",
+  "description": "直连可用｜实测 32/22"
+ },
+ {
+  "name": "古风漫画",
+  "key": "gfmh",
+  "version": "1.3.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/gfmh.js",
+  "description": "直连可用｜实测 24/4"
+ },
+ {
+  "name": "咚漫",
+  "key": "dongmanmanhua",
+  "version": "1.0.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/dongmanmanhua.js",
+  "description": "直连可用｜实测 71/0"
+ },
+ {
+  "name": "咚漫",
+  "key": "dongman",
+  "version": "1.0.8",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/dongman.js",
+  "description": "直连可用｜实测 71/0"
+ },
+ {
+  "name": "图库漫画",
+  "key": "tuku_cc",
+  "version": "1.0.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/tuku_cc.js",
+  "description": "直连可用｜实测 72/21"
+ },
+ {
+  "name": "好看漫画",
+  "key": "haokan_txt",
+  "version": "1.0.4",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/haokan_txt.js",
+  "description": "直连可用｜实测 20/10"
+ },
+ {
+  "name": "如漫画",
+  "key": "rumanhua_fixed_v15",
+  "version": "1.2.8",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/rumanhua_fixed_v15.js",
+  "description": "直连可用｜实测 36/7"
+ },
+ {
+  "name": "如漫画",
+  "key": "rumanhua",
+  "version": "2.4.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/rumanhua.js",
+  "description": "直连可用｜实测 30/7"
+ },
+ {
+  "name": "嬉皮漫畫",
+  "key": "hipmh",
+  "version": "1.0.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/hipmh.js",
+  "description": "直连可用｜实测 46/0"
+ },
+ {
+  "name": "布卡漫画",
+  "key": "bukamh",
+  "version": "1.2.9",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/bukamh.js",
+  "description": "直连可用｜实测 30/10"
+ },
+ {
+  "name": "思思漫画",
+  "key": "sisimanhua",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/sisimanhua.js",
+  "description": "直连可用｜实测 30/30"
+ },
+ {
+  "name": "拷贝漫画",
+  "key": "copy_manga",
+  "version": "1.4.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/copy_manga.js",
+  "description": "直连可用｜实测 51/21"
+ },
+ {
+  "name": "拷贝漫画M",
+  "key": "copy_manga_multi_accounts",
+  "version": "1.4.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/copy_manga_multi_accounts.js",
+  "description": "直连可用｜实测 51/21"
+ },
+ {
+  "name": "来漫画（分流）",
+  "key": "laimanhua_split",
+  "version": "1.2.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/laimanhua_split.js",
+  "description": "直连可用｜实测 65/✗"
+ },
+ {
+  "name": "极速漫画",
+  "key": "one_kkk",
+  "version": "2.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/one_kkk.js",
+  "description": "直连可用｜实测 75/22"
+ },
+ {
+  "name": "次元漫画",
+  "key": "cycomic",
+  "version": "1.0.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/cycomic.js",
+  "description": "直连可用｜实测 22/15"
+ },
+ {
+  "name": "漫客栈",
+  "key": "mkzhan",
+  "version": "1.1.4",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mkzhan.js",
+  "description": "直连可用｜实测 60/12"
+ },
+ {
+  "name": "漫本",
+  "key": "manben",
+  "version": "1.1.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manben.js",
+  "description": "直连可用｜实测 19/12"
+ },
+ {
+  "name": "漫画人",
+  "key": "manhuaren",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manhuaren.js",
+  "description": "直连可用｜实测 104/22"
+ },
+ {
+  "name": "漫画皮",
+  "key": "manhuapi",
+  "version": "1.4.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manhuapi.js",
+  "description": "直连可用｜实测 18/30"
+ },
+ {
+  "name": "漫画看",
+  "key": "mhkan",
+  "version": "1.1.7",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mhkan.js",
+  "description": "直连可用｜实测 17/6"
+ },
+ {
+  "name": "漫画站",
+  "key": "manhuazhan",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manhuazhan.js",
+  "description": "直连可用｜实测 15/10"
+ },
+ {
+  "name": "漫网",
+  "key": "manwang",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manwang.js",
+  "description": "直连可用｜实测 103/1"
+ },
+ {
+  "name": "漫蛙吧",
+  "key": "manwaba",
+  "version": "1.1.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manwaba.js",
+  "description": "直连可用｜实测 24/20"
+ },
+ {
+  "name": "热辣漫画",
+  "key": "hot_manga",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/hot_manga.js",
+  "description": "直连可用｜实测 30/20"
+ },
+ {
+  "name": "热门漫画",
+  "key": "remenmanhua",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/remenmanhua.js",
+  "description": "直连可用｜实测 13/0"
+ },
+ {
+  "name": "爱漫岛",
+  "key": "aiman",
+  "version": "2.3.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/aiman.js",
+  "description": "直连可用｜实测 144/12"
+ },
+ {
+  "name": "爱飒漫画",
+  "key": "isamanhua",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/isamanhua.js",
+  "description": "直连可用｜实测 47/✗"
+ },
+ {
+  "name": "瓜子漫画",
+  "key": "guazimanhua",
+  "version": "1.0.4",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/guazimanhua.js",
+  "description": "直连可用｜实测 24/1"
+ },
+ {
+  "name": "看漫画",
+  "key": "kanman",
+  "version": "2.2.7",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/kanman.js",
+  "description": "直连可用｜实测 57/14"
+ },
+ {
+  "name": "腾讯动漫",
+  "key": "tencent_comics",
+  "version": "1.1.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/tencent_comics.js",
+  "description": "直连可用｜实测 18/10"
+ },
+ {
+  "name": "野蛮漫画",
+  "key": "yemancomic",
+  "version": "1.3.8",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/yemancomic.js",
+  "description": "直连可用｜实测 22/15"
+ },
+ {
+  "name": "飞翔漫画",
+  "key": "ffppt",
+  "version": "1.0.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ffppt.js",
+  "description": "直连可用｜实测 27/1"
+ },
+ {
+  "name": "香蕉漫画",
+  "key": "manhuauo_banana_v2",
+  "version": "1.0.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manhuauo_banana_v2.js",
+  "description": "直连可用｜实测 60/3"
+ },
+ {
+  "name": "香蕉漫画",
+  "key": "banana",
+  "version": "1.0.4",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/banana.js",
+  "description": "直连可用｜实测 60/3"
+ },
+ {
+  "name": "鸟鸟韩漫",
+  "key": "nnhm",
+  "version": "1.3.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/nnhm.js",
+  "description": "直连可用｜实测 45/0"
+ },
+ {
+  "name": "A漫",
+  "key": "aman8",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/aman8.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "CCC追漫台",
+  "key": "ccc",
+  "version": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ccc.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "CosplayTele",
+  "key": "cosplaytele",
+  "version": "1.0.4",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/cosplaytele.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "H-Comic",
+  "key": "hcomic",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/hcomic.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "Mangabz",
+  "key": "mangabz",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mangabz.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "X漫画",
+  "key": "xmanhua",
+  "version": "1.8.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/xmanhua.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "ehentai",
+  "key": "ehentai",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ehentai.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+ },
+ {
+  "name": "hitomi.la",
+  "key": "hitomi",
+  "version": "1.1.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/hitomi.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+ },
+ {
+  "name": "jcomic.net",
+  "key": "jcomic",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/jcomic.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "yande.re",
+  "key": "yandere",
+  "version": "4.9.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/yandere.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "漫小肆",
+  "key": "mxs",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mxs.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "漫画柜",
+  "key": "ManHuaGui",
+  "version": "1.2.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ManHuaGui.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+ },
+ {
+  "name": "漫蛙",
+  "key": "manwa",
+  "version": "1.1.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/manwa.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+ },
+ {
+  "name": "紳士漫畫",
+  "key": "wnacg",
+  "version": "1.0.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/wnacg.js",
+  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+ },
+ {
+  "name": "Komiic",
+  "key": "Komiic",
+  "version": "1.0.8",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/Komiic.js",
+  "description": "直连可用（发现页异常，搜索正常）｜实测 ✗/2｜发现页异常：TypeError: fetch failed"
+ },
+ {
+  "name": "包子漫画",
+  "key": "baozi",
+  "version": "1.1.8",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/baozi.js",
+  "description": "直连可用（发现页异常，搜索正常）｜实测 ✗/10｜发现页异常：Cannot read properties of null (re"
+ },
+ {
+  "name": "爱看漫",
+  "key": "ikmmh",
+  "version": "2.1.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ikmmh.js",
+  "description": "直连可用（发现页异常，搜索正常）｜实测 0/15｜发现页异常：0 条"
+ },
+ {
+  "name": "爱看漫",
+  "key": "ikmmh_v2",
+  "version": "3.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ikmmh_v2.js",
+  "description": "直连可用（发现页异常，搜索正常）｜实测 0/15｜发现页异常：0 条"
+ },
+ {
+  "name": "W漫画",
+  "key": "wmanhua",
+  "version": "1.0.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/wmanhua.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 0/0｜返回 0 条"
+ },
+ {
+  "name": "zero搬运网",
+  "key": "zerobyw",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/zerobyw.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 0/0｜返回 0 条"
+ },
+ {
+  "name": "动漫啦",
+  "key": "dongman_la",
+  "version": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/dongman_la.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 0/0｜返回 0 条"
+ },
+ {
+  "name": "动漫啦",
+  "key": "dongmanla",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/dongmanla.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 0/0｜返回 0 条"
+ },
+ {
+  "name": "包子漫画（修订版）",
+  "key": "baozi_fixed",
+  "version": "1.1.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/baozi_fixed.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 ✗/✗｜未找到首页漫画列表，网站可能改变了页面结构。 搜索接口没有返回网页。"
+ },
+ {
+  "name": "少年ジャンプ＋",
+  "key": "shonen_jump_plus",
+  "version": "1.1.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/shonen_jump_plus.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 ✗/✗｜Unexpected token '<', \"<html>\r\n<h\"... is"
+ },
+ {
+  "name": "禁漫天堂",
+  "key": "jm",
+  "version": "1.4.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/jm.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 ✗/✗｜Cannot read properties of undefined (rea"
+ },
+ {
+  "name": "禁漫天堂X",
+  "key": "jmx",
+  "version": "2.1.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/jmx.js",
+  "description": "站点可达但脚本取不到内容（待更新）｜实测 ✗/✗｜HTTP 404"
+ },
+ {
+  "name": "MYCOMIC",
+  "key": "mycomic",
+  "version": "1.1.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mycomic.js",
+  "description": "需登录后才能使用｜实测 ✗/✗｜Cloudflare 验证拦截：请在漫画源设置中点击「登录」，通过内置浏览器完成"
+ },
+ {
+  "name": "NoyManga",
+  "key": "noymanga",
+  "version": "1.1.5",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/noymanga.js",
+  "description": "需登录后才能使用｜实测 ✗/✗｜尚未登录 NoyManga：请先在源设置中点“登录”（会打开网页），完成后再点“"
+ },
+ {
+  "name": "Picacg",
+  "key": "picacg",
+  "version": "1.0.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/picacg.js",
+  "description": "需登录后才能使用｜实测 ✗/✗｜Not logged in Invalid status code: 0 cre"
+ },
+ {
+  "name": "Pixiv",
+  "key": "pixiv",
+  "version": "1.9.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/pixiv.js",
+  "description": "需登录后才能使用｜实测 ✗/✗｜Login expired"
+ },
+ {
+  "name": "百合会",
+  "key": "baihehui",
+  "version": "1.0.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/baihehui.js",
+  "description": "需登录后才能使用｜实测 0/✗｜百合会搜索需要登录账号，请先在「我的」中登录百合会"
+ },
+ {
+  "name": "优酷漫画 (修复版)",
+  "key": "ykmh",
+  "version": "1.0.6",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ykmh.js",
+  "description": "需人工过 Cloudflare 验证｜实测 ✗/✗｜触发 Cloudflare 验证。请在内置浏览器中打开 https://www."
+ },
+ {
+  "name": "Kavita",
+  "key": "kavita",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/kavita.js",
+  "description": "自建书库，需填自己的服务器地址｜实测 ✗/✗｜需填自己的服务器地址"
+ },
+ {
+  "name": "Komga",
+  "key": "komga",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/komga.js",
+  "description": "自建书库，需填自己的服务器地址｜实测 ✗/✗｜需填自己的服务器地址"
+ },
+ {
+  "name": "Lanraragi",
+  "key": "lanraragi",
+  "version": "1.2.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/lanraragi.js",
+  "description": "自建书库，需填自己的服务器地址｜实测 8/0｜需填自己的服务器地址"
+ },
+ {
+  "name": "18漫画",
+  "key": "mh18",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mh18.js",
+  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 000 / 代理 000；Cannot read properties"
+ },
+ {
+  "name": "カドコミ",
+  "key": "comic_walker",
+  "version": "1.0.1",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/comic_walker.js",
+  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 403 / 代理 403"
+ },
+ {
+  "name": "哔哩漫画",
+  "key": "bilimanga",
+  "version": "1.6.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/bilimanga.js",
+  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 403 / 代理 403"
+ },
+ {
+  "name": "嗨皮漫画",
+  "key": "happy",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/happy.js",
+  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 000 / 代理 000；主页请求失败: 0 搜索接口请求失败: 0"
+ },
+ {
+  "name": "漫画1234",
+  "key": "mh1234",
+  "version": "1.0.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mh1234.js",
+  "description": "站点已不可访问｜实测 0/✗｜站点直连 403 / 代理 403"
+ },
+ {
+  "name": "漫画1234（新版网站）",
+  "key": "mh1234_fixed",
+  "version": "1.2.2",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mh1234_fixed.js",
+  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 000 / 代理 000；未找到首页漫画列表，网站可能改变了页面结构。"
+ }
+]
