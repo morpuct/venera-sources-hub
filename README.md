@@ -13,6 +13,7 @@
 | `index.recheck.usable.json` | 80 | **实测可用**：94 条逐条跑过发现/搜索/详情/正文，剔除失效与待修，需代理/登录/自建的也收入（`description` 注明） |
 | `index.recheck.json` | 94 | 全量对照：含失效条目，便于逐条截图举证 |
 | `index.baozi.json` | 1 | 包子漫画单条（`baozi_app`，目录读 App 详情页，单话 163 图） |
+| `index.pending.json` | 2 | 待验证：禁漫天堂 / 禁漫天堂X（需代理；接口签名待确认） |
 
 在 Venera / 漫阅 里“添加源链接”填：
 

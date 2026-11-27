@@ -1,0 +1,16 @@
+[
+ {
+  "name": "禁漫天堂（待验证·需代理）",
+  "key": "jm",
+  "version": "1.4.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/jm.js",
+  "description": "待验证：直连域名全不通，需代理｜接口返回 Not legal:api（新版 API 域名/签名未知）｜图片 CDN 直连可用｜2026-11-27 复查"
+ },
+ {
+  "name": "禁漫天堂X（待验证·需代理）",
+  "key": "jmx",
+  "version": "2.1.0",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/jmx.js",
+  "description": "待验证：同站另一实现｜直连不通，代理下页面 403 挑战｜2026-11-27 复查"
+ }
+]
