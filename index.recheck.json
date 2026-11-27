@@ -375,7 +375,7 @@
   "key": "aman8",
   "version": "1.0.0",
   "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/aman8.js",
-  "description": "需代理才能访问｜实测 ✗/✗｜直连不通，代理正常"
+  "description": "需代理才能访问｜实测 ✗/✗｜站点首页直连可开，但源所用接口直连不通，代理正常"
  },
  {
   "name": "CCC追漫台",
@@ -417,14 +417,14 @@
   "key": "ehentai",
   "version": "1.2.0",
   "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/ehentai.js",
-  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+  "description": "需代理才能访问｜实测 ✗/✗｜站点需代理；代理出口 IP 被站点封禁，换干净线路可用"
  },
  {
   "name": "hitomi.la",
   "key": "hitomi",
   "version": "1.1.2",
   "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/hitomi.js",
-  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+  "description": "需代理才能访问｜实测 ✗/✗｜站点需代理；脚本用字节流解密，本地外壳未能跑通"
  },
  {
   "name": "jcomic.net",
@@ -466,7 +466,7 @@
   "key": "wnacg",
   "version": "1.0.6",
   "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/wnacg.js",
-  "description": "需代理才能访问｜实测 ✗/✗｜站点直连 000，代理 200"
+  "description": "需代理才能访问｜实测 ✗/✗｜站点需代理；脚本用字节流解密，本地外壳未能跑通"
  },
  {
   "name": "Komiic",
@@ -620,7 +620,7 @@
   "key": "mh18",
   "version": "1.0.0",
   "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/mh18.js",
-  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 000 / 代理 000；Cannot read properties"
+  "description": "站点已不可访问｜实测 ✗/✗｜域名已被劫持解析（指向 216.239.x.x），源无法救"
  },
  {
   "name": "カドコミ",
@@ -634,7 +634,7 @@
   "key": "bilimanga",
   "version": "1.6.2",
   "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/bilimanga.js",
-  "description": "站点已不可访问｜实测 ✗/✗｜站点直连 403 / 代理 403"
+  "description": "站点已不可访问｜实测 ✗/✗｜站点直连/代理均 403（防盗链），且需登录才能浏览"
  },
  {
   "name": "嗨皮漫画",
