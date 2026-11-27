@@ -1,0 +1,9 @@
+[
+ {
+  "name": "包子漫画（webmota 修复版）",
+  "key": "baozi_webmota",
+  "version": "1.1.3",
+  "url": "https://cdn.jsdelivr.net/gh/morpuct/venera-sources-hub@main/manyue/baozi_webmota.js",
+  "description": "直连可用｜实测 发现108/搜索100+｜修正首页标题选择器 div.catalog-title → .catalog-title；入口 cn.webmota.com（站点偏慢，首开 2~13 秒）"
+ }
+]
