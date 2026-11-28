@@ -473,43 +473,85 @@ class Baozi extends ComicSource {
   comic = {
     // 加载漫画信息
     loadInfo: async (id) => {
-      // 网页详情页已改前端渲染（章节列表取不到），改读 App 详情页的服务端渲染结果
-      let res = await Network.get(`https://appcn.baozimh.com/baozimhapp/comic/${id}`, {
-        "User-Agent": this.userAgent,
-        Referer: "https://appcn.baozimh.com/",
-        "cache-time": "no",
-      });
-      if (res.status !== 200) throw "包子：App 详情页返回 " + res.status;
-      const html = String(res.body || "");
-      const pick = (name) => {
-        const m = html.match(new RegExp('<meta[^>]+(?:property|name)="' + name + '"[^>]+content="([^"]*)"', "i"));
+      // 目录优先读网页详情页（服务端渲染，章节链接在 HTML 里，不走 CF 更严的 App 域）
+      const parseAnchors = (html) => {
+        const out = new Map();
+        const chunks = String(html || "").split("<a ").slice(1);
+        for (const chunk of chunks) {
+          if (chunk.indexOf("page_direct") < 0 || chunk.indexOf("chapter_slot=") < 0) continue;
+          const m = chunk.match(/chapter_slot=(\d+)/);
+          const sec = chunk.match(/section_slot=(\d+)/);
+          if (!m) continue;
+          const name = (chunk.match(/<span[^>]*>([^<]*)<\/span>/) || [])[1] || "";
+          const label = name.replace(/\s+/g, " ").trim();
+          if (!label) continue;
+          const key = Number(sec ? sec[1] : 0) + "_" + m[1];
+          if (!out.has(key)) out.set(key, label);
+        }
+        return out;
+      };
+      const parseApp = (html) => {
+        const out = new Map();
+        const re = /send_app_msg\('call_page', \['chapter', '([^']+)', (\d+), (\d+)\]\)[\s\S]{0,400}?<span[^>]*>([^<]*)<\/span>/g;
+        let m;
+        while ((m = re.exec(html)) !== null) {
+          const label = m[4].replace(/\s+/g, " ").trim();
+          if (label) out.set(Number(m[2]) + "_" + Number(m[3]), label);
+        }
+        return out;
+      };
+      const pickMeta = (html, name) => {
+        const m = String(html).match(new RegExp('<meta[^>]+(?:property|name)="' + name + '"[^>]+content="([^"]*)"', "i"));
         return m ? m[1].trim() : "";
       };
-      let title = pick("og:novel:book_name") || pick("og:title") || id;
-      let cover = pick("og:image");
-      let author = pick("og:novel:author") || "未知";
-      let description = pick("og:description") || "";
-      let updateTime = pick("og:novel:update_time") || pick("og:novel:latest_chapter_name");
-      const items = new Map();
-      const re = /send_app_msg\('call_page', \['chapter', '([^']+)', (\d+), (\d+)\]\)[\s\S]{0,400}?<span[^>]*>([^<]*)<\/span>/g;
-      let m;
-      while ((m = re.exec(html)) !== null) {
-        const sec = Number(m[2]), num = Number(m[3]);
-        const name = m[4].replace(/\s+/g, " ").trim();
-        items.set(sec + "_" + num, { sec: sec, num: num, name: name });
+      const sortChapters = (map) => {
+        const ordered = [...map.keys()].sort((a, b) => {
+          const [as, an] = a.split("_").map(Number), [bs, bn] = b.split("_").map(Number);
+          return as - bs || an - bn;
+        });
+        const res = new Map();
+        for (const k of ordered) res.set(k, map.get(k));
+        return res;
+      };
+      const sources = [
+        { url: "https://" + this.lang + ".webmota.com/comic/" + id, parse: parseAnchors },
+        { url: "https://appcn.baozimh.com/baozimhapp/comic/" + id, parse: parseApp },
+      ];
+      let lastError = null, meta = {}, picked = null;
+      for (const src of sources) {
+        try {
+          const res = await Network.get(src.url, {
+            "User-Agent": this.userAgent,
+            Referer: "https://" + this.lang + ".webmota.com/",
+            "cache-time": "no",
+          });
+          if (res.status !== 200) { lastError = "HTTP " + res.status; continue; }
+          const html = String(res.body || "");
+          const map = src.parse(html);
+          if (map.size === 0) { lastError = "没解析出章节"; continue; }
+          picked = sortChapters(map);
+          meta = {
+            title: pickMeta(html, "og:novel:book_name") || pickMeta(html, "og:title") || id,
+            cover: pickMeta(html, "og:image"),
+            author: pickMeta(html, "og:novel:author") || "未知",
+            description: pickMeta(html, "og:description") || "",
+            updateTime: pickMeta(html, "og:novel:update_time") || pickMeta(html, "og:novel:latest_chapter_name"),
+          };
+          if (!meta.title || meta.title === id) meta.title = pickMeta(html, "og:title") || id;
+          break;
+        } catch (e) {
+          lastError = e && e.message ? e.message : String(e);
+        }
       }
-      if (items.size === 0) throw "包子：App 详情页没解析出章节，站点结构可能又变了。";
-      const ordered = [...items.values()].sort((x, y) => x.sec - y.sec || x.num - y.num);
-      let chapters = new Map();
-      for (const c of ordered) chapters.set(c.sec + "_" + c.num, c.name);
+      if (!picked) throw new Error("包子：目录读取失败（" + (lastError || "未知") + "），请重试。");
       return new ComicDetails({
-        title: title,
-        cover: cover,
-        description: description,
-        tags: { 作者: [author] },
-        chapters: chapters,
+        title: meta.title,
+        cover: meta.cover,
+        description: meta.description,
+        tags: { 作者: [meta.author] },
+        chapters: picked,
         recommend: [],
-        updateTime: updateTime,
+        updateTime: meta.updateTime,
       });
     },
     loadEp: async (comicId, epId) => {
